@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>🎮 Quyền Lực Kinh Tế: Tập đoàn Nhà nước & Quyền lực thị trường</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app">
+    <div id="screen-lobby" class="screen">
+      <h1 class="title">QUYỀN LỰC KINH TẾ</h1>
+      <div class="sub">Tập đoàn Nhà nước & Quyền lực thị trường — Nhóm 4</div>
+      <div class="tagline">"Quyền lực kinh tế – Khi thị trường và nhà nước cùng định hình tương lai."</div>
+      <div class="lobby-box">
+        <input id="nameInput" placeholder="Tên bạn" />
+        <button id="createBtn">Tạo phòng mới</button>
+        <input id="roomInput" placeholder="Mã phòng (nếu có)" />
+        <button id="joinBtn">Tham gia phòng</button>
+        <div id="lobbyInfo"></div>
+        <div id="playerList"></div>
+      </div>
+    </div>
+
+    <div id="screen-game" class="screen hidden">
+      <div id="topbar">
+        <div id="roomLabel">Phòng: -</div>
+        <div id="phaseLabel">Giai đoạn: -</div>
+        <div id="timerLabel">00:00</div>
+        <div id="scoresLabel"></div>
+      </div>
+      <div id="main">
+        <div id="board">
+          <div id="eventBox" class="card">Chưa có sự kiện</div>
+          <div id="mapBox">MAP (hiệu ứng động)</div>
+          <div id="actionPanel" class="card">
+            <div id="teamRole">Vai trò: -</div>
+            <div id="yourTeam">Phe: -</div>
+            <div id="actionsList">Chọn hành động sẽ hiện ở đây</div>
+            <button id="chooseA">Chọn A</button>
+            <button id="chooseB">Chọn B</button>
+            <button id="chooseC">Chọn C</button>
+          </div>
+        </div>
+        <div id="chatPanel">
+          <div id="chatTabs">
+            <button id="tabGlobal" class="active">Toàn quốc</button>
+            <button id="tabTeam">Trong phe</button>
+          </div>
+          <div id="chatWindow"></div>
+          <input id="chatInput" placeholder="Gõ tin nhắn..." />
+          <button id="sendChat">Gửi</button>
+          <div id="playersPanel" class="card"></div>
+          <div id="gameControls" class="card">
+            <button id="startBtn" class="hidden">🎮 Bắt đầu Game</button>
+            <button id="forceStartBtn" style="background:#ff6600;margin-top:10px">🚀 Force Start (Debug)</button>
+          </div>
+        </div>
+      </div>
+      <div id="history"></div>
+    </div>
+  </div>
+<script src="/socket.io/socket.io.js"></script>
+<script src="client.js"></script>
+</body>
+</html>

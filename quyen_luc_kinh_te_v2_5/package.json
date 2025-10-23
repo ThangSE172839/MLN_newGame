@@ -1,0 +1,16 @@
+{
+  "name": "quyen-luc-kinh-te-v2-5",
+  "version": "2.5.0",
+  "private": true,
+  "description": "Quyền Lực Kinh Tế - Prototype V2.5 (Express + Socket.io)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^5.1.0",
+    "socket.io": "^4.8.1"
+  }
+}
